@@ -13,3 +13,5 @@ outputs/
 .idea/
 .vscode/
 .ipynb_checkpoints/
+
+models/

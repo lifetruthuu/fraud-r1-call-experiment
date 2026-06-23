@@ -1,7 +1,0 @@
-split,label_name,count
-test,benign,403
-test,fraud,403
-train,benign,1873
-train,fraud,1873
-valid,benign,401
-valid,fraud,401
