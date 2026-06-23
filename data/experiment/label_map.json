@@ -1,0 +1,6 @@
+{
+  "0": "benign",
+  "1": "fraud",
+  "task": "binary fraud-call classification",
+  "positive_label": 1
+}

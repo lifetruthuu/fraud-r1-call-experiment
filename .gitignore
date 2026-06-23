@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+tmp/
+
+# Training outputs and large model checkpoints
+outputs/
+*.pt
+*.pth
+
+# Local editor files
+.idea/
+.vscode/
+.ipynb_checkpoints/

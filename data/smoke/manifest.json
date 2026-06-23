@@ -1,0 +1,101 @@
+{
+  "purpose": "Tiny smoke-test data for server environment and pipeline checks. Not for final reporting.",
+  "data_dir": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment",
+  "out_dir": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke",
+  "train_per_label": 64,
+  "valid_per_label": 24,
+  "test_per_label": 24,
+  "seed": 42,
+  "datasets": [
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/supervised/train.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/supervised/train.csv",
+      "rows": 128,
+      "label_counts": {
+        "benign": 64,
+        "fraud": 64
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/supervised/valid.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/supervised/valid.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/supervised/test_original.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/supervised/test_original.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_emotional_manipulation.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_emotional_manipulation.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_multi_round_escalation.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_multi_round_escalation.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_original.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_original.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_semantic_paraphrase.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_semantic_paraphrase.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_textfooler_attack.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_textfooler_attack.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_trust_building.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_trust_building.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    },
+    {
+      "source": "/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_urgency_pressure.csv",
+      "path": "/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_urgency_pressure.csv",
+      "rows": 48,
+      "label_counts": {
+        "benign": 24,
+        "fraud": 24
+      }
+    }
+  ]
+}

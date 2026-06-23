@@ -1,0 +1,26 @@
+{
+  "fraud_type": {
+    "benign": 0,
+    "loan_credit": 1,
+    "refund_after_sale": 2,
+    "investment_finance": 3,
+    "bank_account": 4,
+    "prize_lottery": 5,
+    "ecommerce_logistics": 6,
+    "identity_official": 7,
+    "housing_rental": 8,
+    "other_fraud": 9
+  },
+  "risk_action": {
+    "benign": 0,
+    "credential_request": 1,
+    "link_install": 2,
+    "payment_transfer": 3,
+    "personal_info_request": 4,
+    "urgency_pressure": 5,
+    "trust_building": 6,
+    "other_risk": 7
+  },
+  "source": "weak_keyword_rules_v1",
+  "intended_use": "Optional ELCF-inspired multi-task learning; not real human annotation."
+}

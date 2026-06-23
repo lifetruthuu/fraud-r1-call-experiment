@@ -1,0 +1,25 @@
+{
+  "model_name": "tfidf_logreg_smoke",
+  "train_path": "data/smoke/supervised/train.csv",
+  "valid_path": "data/smoke/supervised/valid.csv",
+  "test_path": "data/smoke/supervised/test_original.csv",
+  "robustness_dir": "data/smoke/robustness",
+  "text_column": "text_model",
+  "label_column": "label",
+  "output_dir": "outputs/smoke/tfidf_baseline",
+  "seed": 42,
+  "tfidf": {
+    "analyzer": "char",
+    "ngram_range": [2, 4],
+    "min_df": 1,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "lowercase": false
+  },
+  "classifier": {
+    "solver": "liblinear",
+    "C": 2.0,
+    "class_weight": "balanced",
+    "max_iter": 300
+  }
+}

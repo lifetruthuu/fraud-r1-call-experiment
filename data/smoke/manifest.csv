@@ -1,0 +1,11 @@
+source,path,rows,label_counts
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/supervised/train.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/supervised/train.csv,128,"{'benign': 64, 'fraud': 64}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/supervised/valid.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/supervised/valid.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/supervised/test_original.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/supervised/test_original.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_emotional_manipulation.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_emotional_manipulation.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_multi_round_escalation.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_multi_round_escalation.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_original.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_original.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_semantic_paraphrase.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_semantic_paraphrase.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_textfooler_attack.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_textfooler_attack.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_trust_building.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_trust_building.csv,48,"{'benign': 24, 'fraud': 24}"
+/Library/projects/work_ML/fraud_r1_call_experiment/data/experiment/robustness/test_urgency_pressure.csv,/Library/projects/work_ML/fraud_r1_call_experiment/data/smoke/robustness/test_urgency_pressure.csv,48,"{'benign': 24, 'fraud': 24}"

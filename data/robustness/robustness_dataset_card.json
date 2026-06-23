@@ -1,0 +1,13 @@
+{
+  "base_split": "/Library/projects/work_ML/fraud_r1_call_experiment/data/processed/test.csv",
+  "strategies": {
+    "original": "Unmodified original test set.",
+    "textfooler_attack": "Use the workbook's TextFooler-attacked fraud dialogue for positive test samples; benign samples unchanged.",
+    "trust_building": "Add official-sounding work order, identity and verification context while softening obvious risk terms.",
+    "urgency_pressure": "Add time pressure and consequence framing while preserving the original fraud label.",
+    "emotional_manipulation": "Add empathy, fear of loss and helpfulness framing.",
+    "multi_round_escalation": "Split the inducement into additional context-building turns before action requests.",
+    "semantic_paraphrase": "Replace surface fraud keywords with euphemisms while preserving intent."
+  },
+  "label_policy": "Positive fraud labels are preserved after rewriting; synthetic benign test samples are kept unchanged in each strategy set."
+}

@@ -1,0 +1,25 @@
+{
+  "model_name": "tfidf_logreg_baseline",
+  "train_path": "data/experiment/supervised/train.csv",
+  "valid_path": "data/experiment/supervised/valid.csv",
+  "test_path": "data/experiment/supervised/test_original.csv",
+  "robustness_dir": "data/experiment/robustness",
+  "text_column": "text_model",
+  "label_column": "label",
+  "output_dir": "outputs/tfidf_baseline",
+  "seed": 42,
+  "tfidf": {
+    "analyzer": "char",
+    "ngram_range": [2, 4],
+    "min_df": 2,
+    "max_features": 90000,
+    "sublinear_tf": true,
+    "lowercase": false
+  },
+  "classifier": {
+    "solver": "liblinear",
+    "C": 2.0,
+    "class_weight": "balanced",
+    "max_iter": 1000
+  }
+}
