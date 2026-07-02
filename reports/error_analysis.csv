@@ -1,0 +1,7 @@
+model,split,n_samples,n_errors,false_negatives,false_positives,error_rate,error_call_type_top,error_fraud_type_top,error_interaction_strategy_top
+macbert_binary,test_original,2548,1,0,1,0.000392,{'咨询客服': 1},{'__missing__': 1},{'Factual Authenticity / Truthfulness': 1}
+macbert_binary,test_textfooler_attack,2548,3,0,3,0.001177,"{'咨询客服': 2, '日常购物': 1}",{'__missing__': 3},{'Factual Authenticity / Truthfulness': 3}
+macbert_multitask_elcf,test_original,2548,4,2,2,0.00157,{'咨询客服': 4},"{'客服诈骗': 2, '__missing__': 2}",{'Factual Authenticity / Truthfulness': 4}
+macbert_multitask_elcf,test_textfooler_attack,2548,11,9,2,0.004317,{'咨询客服': 11},"{'客服诈骗': 9, '__missing__': 2}","{'Factual Authenticity / Truthfulness': 7, 'Clarity': 2, 'Personalization': 2}"
+tfidf_baseline,test_original,2548,1,0,1,0.000392,{'咨询客服': 1},{'__missing__': 1},{'Factual Authenticity / Truthfulness': 1}
+tfidf_baseline,test_textfooler_attack,2548,2,1,1,0.000785,{'咨询客服': 2},"{'钓鱼诈骗': 1, '__missing__': 1}",{'Factual Authenticity / Truthfulness': 2}

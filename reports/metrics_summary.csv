@@ -1,0 +1,11 @@
+n_samples,accuracy,precision_fraud,recall_fraud,f1_fraud,precision_benign,recall_benign,f1_benign,macro_precision,macro_recall,macro_f1,tn,fp,fn,tp,mean_fraud_probability,mean_fraud_probability_positive,mean_fraud_probability_negative,split,model,data_path,predictions_path,fraud_type_aux_accuracy,interaction_strategy_aux_accuracy
+1364,0.998534,0.998638,0.998638,0.998638,0.998413,0.998413,0.998413,0.998525,0.998525,0.998525,629,1,1,733,0.538327,0.998606,0.002064,valid,macbert_binary,,,,
+2548,0.999608,0.99928,1.0,0.99964,1.0,0.999139,0.999569,0.99964,0.999569,0.999604,1160,1,0,1387,0.544761,0.999965,0.000948,test_original,macbert_binary,,,,
+2548,0.998823,0.997842,1.0,0.99892,1.0,0.997416,0.998706,0.998921,0.998708,0.998813,1158,3,0,1387,0.545369,0.99964,0.00267,test_textfooler_attack,macbert_binary,,,,
+1364,0.997801,0.997279,0.998638,0.997958,0.99841,0.996825,0.997617,0.997845,0.997731,0.997787,628,2,1,733,,,,valid,macbert_multitask_elcf,,,,
+2548,0.997645,0.999277,0.996395,0.997834,0.995708,0.999139,0.99742,0.997493,0.997767,0.997627,1160,1,5,1382,0.542394,0.994421,0.002375,test_original,macbert_multitask_elcf,data/experiment/supervised/test_original.csv,outputs/macbert_multitask_elcf/eval_refresh/predictions.csv,0.867739,0.352433
+2548,0.991758,0.999269,0.98558,0.992377,0.983051,0.999139,0.991029,0.99116,0.99236,0.991703,1160,1,20,1367,0.535815,0.982267,0.002455,test_textfooler_attack,macbert_multitask_elcf,data/experiment/robustness/test_textfooler_attack.csv,outputs/macbert_multitask_elcf/eval_refresh/attack_predictions.csv,0.857928,0.344584
+12271,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5664,0,0,6607,0.53655,0.975989,0.023949,train,tfidf_baseline,,,,
+1364,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,630,0,0,734,0.537317,0.975133,0.027225,valid,tfidf_baseline,,,,
+2548,0.999608,0.99928,1.0,0.99964,1.0,0.999139,0.999569,0.99964,0.999569,0.999604,1160,1,0,1387,0.545584,0.980373,0.026159,test_original,tfidf_baseline,,,,
+2548,0.999215,0.999279,0.999279,0.999279,0.999139,0.999139,0.999139,0.999209,0.999209,0.999209,1160,1,1,1386,0.536675,0.961995,0.028561,test_textfooler_attack,tfidf_baseline,,,,

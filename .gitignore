@@ -4,14 +4,20 @@ __pycache__/
 .venv/
 tmp/
 
-# Training outputs and large model checkpoints
+# Generated experiment data and reports
+data/experiment/
 outputs/
+
+# Large local model checkpoints
+models/
 *.pt
 *.pth
+*.bin
+*.safetensors
+*.h5
+*.msgpack
 
 # Local editor files
 .idea/
 .vscode/
 .ipynb_checkpoints/
-
-models/

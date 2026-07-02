@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "model_name": "models/chinese-macbert-base",
+  "train_path": "data/experiment/supervised/train.csv",
+  "valid_path": "data/experiment/supervised/valid.csv",
+  "test_path": "data/experiment/supervised/test_original.csv",
+  "attack_path": "data/experiment/robustness/test_textfooler_attack.csv",
+  "text_column": "text_model",
+  "label_column": "label",
+  "output_dir": "outputs/macbert_binary",
+  "max_length": 256,
+  "batch_size": 16,
+  "epochs": 3,
+  "learning_rate": 2e-5,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "gradient_clip": 1.0,
+  "early_stop_patience": 2,
+  "device": "auto"
+}
+

@@ -20,7 +20,8 @@
 - `dataset/测试集结果.csv`
 - `dataset/TextFooler攻击后新的欺诈通话数据.xlsx`
 - `dataset/说明.txt`
-- `dataset/需要运行或复现的论文：2025 Fraud-R1.pdf`
+
+课程作业要求、Fraud-R1 论文和 ELCF 参考论文位于 `paper/`，它们用于项目背景、复现说明和报告写作，不作为数据处理脚本的运行输入。
 
 后续所有正式实验必须遵守以下事实：
 
